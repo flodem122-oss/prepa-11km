@@ -1,0 +1,17 @@
+{
+  "name": "Prépa 11 km Février",
+  "short_name": "Prépa 11 km",
+  "description": "Suivi de la préparation du 11 km du 12 février 2027",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F3F7FA",
+  "theme_color": "#0082C3",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
